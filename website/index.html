@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Hair Pirates Bot — AI-Powered Telegram Bot</title>
+  <meta name="description" content="Meet the Red Hair Pirates Bot — an AI-powered Telegram bot fueled by Akash AI. Chat with intelligence, command the seas." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-skull">&#9760;</span>
+        <span class="logo-text">Red Hair Pirates</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#commands">Commands</a></li>
+        <li><a href="#howto">How to Use</a></li>
+        <li><a href="#cta" class="btn-nav">Add to Telegram</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features">Features</a>
+      <a href="#commands">Commands</a>
+      <a href="#howto">How to Use</a>
+      <a href="#cta">Add to Telegram</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="ocean-bg">
+      <div class="wave wave1"></div>
+      <div class="wave wave2"></div>
+      <div class="wave wave3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">&#9760; Powered by Akash AI</div>
+      <h1 class="hero-title">
+        Red Hair<br/>
+        <span class="gradient-text">Pirates Bot</span>
+      </h1>
+      <p class="hero-sub">
+        An AI-powered Telegram companion that brings the spirit of adventure<br/>
+        to every conversation. Chat smarter. Sail further.
+      </p>
+      <div class="hero-actions">
+        <a href="#cta" class="btn-primary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.29 13.447 4.33 12.532c-.66-.205-.672-.66.136-.975l10.6-4.09c.552-.2 1.035.12.828.754z"/></svg>
+          Add to Telegram
+        </a>
+        <a href="#features" class="btn-secondary">Explore Features</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">5</span>
+          <span class="stat-label">Commands</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">AI</span>
+          <span class="stat-label">Akash Powered</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">24/7</span>
+          <span class="stat-label">Always Online</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-ship">
+      <div class="ship-icon">&#9875;</div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Offer</span>
+        <h2>A bot worthy of the <span class="gradient-text">Grand Line</span></h2>
+        <p>Built with battle-tested AI and a pirate's spirit. Here's what makes us different.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">&#129504;</div>
+          <h3>Akash AI Chat</h3>
+          <p>Engage in intelligent conversations powered by the Akash AI engine. Ask anything, get real answers instantly.</p>
+        </div>
+        <div class="feature-card feature-card--highlight">
+          <div class="feature-badge">Most Used</div>
+          <div class="feature-icon">&#9889;</div>
+          <h3>Instant Responses</h3>
+          <p>No lag, no waiting. The bot thinks fast and replies even faster — just like a seasoned navigator.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#128736;</div>
+          <h3>Simple Commands</h3>
+          <p>Five clean commands cover everything you need. No learning curve, just pure utility from day one.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#128681;</div>
+          <h3>Status Monitoring</h3>
+          <p>Check the bot's health and AI service availability at any time with a single command.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#128421;</div>
+          <h3>Lightweight</h3>
+          <p>No bloat, no unnecessary complexity. Pure Python, fast execution, minimal footprint.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#128274;</div>
+          <h3>Secure by Design</h3>
+          <p>API keys and tokens are environment-managed. No credentials are ever exposed in code.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMMANDS ===== -->
+  <section class="commands" id="commands">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Bot Commands</span>
+        <h2>Five commands, <span class="gradient-text">infinite possibilities</span></h2>
+        <p>Everything you need to navigate the seas of conversation.</p>
+      </div>
+      <div class="commands-grid">
+        <div class="command-card" data-cmd="/start">
+          <div class="command-header">
+            <span class="command-name">/start</span>
+            <span class="command-tag">Onboarding</span>
+          </div>
+          <p class="command-desc">Begin your journey. The bot greets you and explains what it can do.</p>
+        </div>
+        <div class="command-card" data-cmd="/help">
+          <div class="command-header">
+            <span class="command-name">/help</span>
+            <span class="command-tag">Guide</span>
+          </div>
+          <p class="command-desc">Lost at sea? Get a full list of commands and how to use each one.</p>
+        </div>
+        <div class="command-card command-card--featured" data-cmd="/ai">
+          <div class="command-header">
+            <span class="command-name">/ai &lt;message&gt;</span>
+            <span class="command-tag tag--gold">AI Powered</span>
+          </div>
+          <p class="command-desc">Send any message to Akash AI and receive a thoughtful, intelligent response in seconds.</p>
+          <div class="command-example">
+            <span class="example-label">Example</span>
+            <code>/ai What is the fastest route to the New World?</code>
+          </div>
+        </div>
+        <div class="command-card" data-cmd="/status">
+          <div class="command-header">
+            <span class="command-name">/status</span>
+            <span class="command-tag">Health</span>
+          </div>
+          <p class="command-desc">Check the bot's current status, AI availability, and your user information.</p>
+        </div>
+        <div class="command-card" data-cmd="/version">
+          <div class="command-header">
+            <span class="command-name">/version</span>
+            <span class="command-tag">Info</span>
+          </div>
+          <p class="command-desc">View the current bot version and the status of all integrated services.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW TO USE ===== -->
+  <section class="howto" id="howto">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get Started</span>
+        <h2>Set sail in <span class="gradient-text">three steps</span></h2>
+        <p>From zero to chatting with AI in under two minutes.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Find the Bot</h3>
+            <p>Search for <strong>@RedHairPiratesBot</strong> on Telegram or click the "Add to Telegram" button.</p>
+          </div>
+          <div class="step-icon">&#128270;</div>
+        </div>
+        <div class="step-arrow">&#8594;</div>
+        <div class="step">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Start the Bot</h3>
+            <p>Send the <strong>/start</strong> command to wake up the bot and get your welcome message.</p>
+          </div>
+          <div class="step-icon">&#9992;</div>
+        </div>
+        <div class="step-arrow">&#8594;</div>
+        <div class="step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Chat with AI</h3>
+            <p>Use <strong>/ai your message</strong> to talk to Akash AI. Ask questions, get help, explore ideas.</p>
+          </div>
+          <div class="step-icon">&#129504;</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta" id="cta">
+    <div class="ocean-bg-cta">
+      <div class="wave wave1"></div>
+      <div class="wave wave2"></div>
+    </div>
+    <div class="container cta-inner">
+      <div class="skull-deco">&#9760;</div>
+      <h2>Ready to join the crew?</h2>
+      <p>Add the Red Hair Pirates Bot to your Telegram and experience AI-powered chat today. The adventure begins with one command.</p>
+      <a href="https://t.me/RedHairPiratesBot" class="btn-primary btn-large">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.29 13.447 4.33 12.532c-.66-.205-.672-.66.136-.975l10.6-4.09c.552-.2 1.035.12.828.754z"/></svg>
+        Add to Telegram — It's Free
+      </a>
+      <p class="cta-note">No sign-up required. Open Telegram and start chatting.</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-skull">&#9760;</span>
+        <span>Red Hair Pirates Bot</span>
+      </div>
+      <p class="footer-copy">Built with Python &amp; Akash AI &middot; Open source &amp; free to use</p>
+      <div class="footer-links">
+        <a href="https://github.com/chente1989/new-telegram-bot" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://akash.network" target="_blank" rel="noopener">Akash Network</a>
+        <a href="https://telegram.org" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
